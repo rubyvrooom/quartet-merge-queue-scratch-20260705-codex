@@ -1,0 +1,12 @@
+name: Scratch CI
+
+on:
+  pull_request:
+  merge_group:
+
+jobs:
+  scratch-ci:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Show event
+        run: echo "event=${{ github.event_name }}"
